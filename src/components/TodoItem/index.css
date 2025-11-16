@@ -1,0 +1,28 @@
+.todo-item{
+ display: flex;
+ flex-direction: row;
+ justify-content: space-between;
+}
+.title-heading{
+    font-size:25px;
+    font-weight:500;
+    color:#000000;
+}
+.delete{
+   background-color:#ffffff ;
+   color:#ff0b37;
+   border:#ff0b37 1px solid;
+   border-radius: 10px;
+   padding-left: 15px;
+   padding-right: 15px;
+   width:100px;
+   height:25px;
+
+}
+.btn-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top:5px;
+    padding-left:20px;
+}
